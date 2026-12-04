@@ -1,1 +1,0 @@
-var e={};throw Error(`Could not resolve "gifenc" imported by "@opendata-ai/openchart-vanilla". Is it installed?`);export{e as default};
